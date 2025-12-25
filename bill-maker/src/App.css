@@ -1,0 +1,798 @@
+.invoice-container {
+
+  display: flex;
+
+  width: 100vw;
+
+  height: 100vh;
+
+  background-color: #525659;
+
+  overflow: hidden;
+
+}
+
+
+
+/* Left Panel: The Form */
+
+.form-panel-container {
+
+  flex: 0 0 450px;
+
+  background: #f8fafc;
+
+  height: 100vh;
+
+  overflow-y: auto;
+
+  border-right: 2px solid #ddd;
+
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+
+  padding: 20px;
+
+}
+
+
+
+/* Right Panel: The Preview */
+
+.preview-panel-container {
+
+  flex: 1;
+
+  height: 100vh;
+
+  overflow-y: auto;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  padding: 40px 20px;
+
+}
+
+
+
+/* =========================================
+
+   DOWNLOAD BUTTON
+
+   ========================================= */
+
+
+
+.download-btn {
+
+  background: #2563eb;
+
+  color: white;
+
+  padding: 10px 16px;
+
+  border-radius: 6px;
+
+  border: none;
+
+  cursor: pointer;
+
+  margin-bottom: 10px;
+
+  font-size: 0.9rem;
+
+  font-weight: 600;
+
+}
+
+
+
+.download-btn:hover {
+
+  background: #1d4ed8;
+
+}
+
+
+
+/* =========================================
+
+   2. USER-FRIENDLY FORM STYLES
+
+   ========================================= */
+
+
+
+.form-panel {
+
+  color: #334155;
+
+}
+
+
+
+.form-header {
+
+  margin-bottom: 30px;
+
+  border-bottom: 2px solid #e2e8f0;
+
+  padding-bottom: 10px;
+
+}
+
+
+
+.form-header h1 {
+
+  color: #1e293b;
+
+  margin: 0;
+
+  font-size: 1.5rem;
+
+}
+
+
+
+.form-header p {
+
+  color: #64748b;
+
+  margin-top: 5px;
+
+  font-size: 0.9rem;
+
+}
+
+
+
+.form-section {
+
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 8px;
+
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+
+  margin-bottom: 25px;
+
+}
+
+
+
+.form-section h3 {
+
+  margin-top: 0;
+
+  margin-bottom: 20px;
+
+  font-size: 1.1rem;
+
+  border-left: 4px solid #3b82f6;
+
+  padding-left: 10px;
+
+}
+
+
+
+/* Grids */
+
+.grid-2 {
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 15px;
+
+}
+
+
+
+.full-width {
+
+  grid-column: span 2;
+
+}
+
+
+
+/* Item Cards */
+
+.item-card {
+
+  background: #f1f5f9;
+
+  padding: 15px;
+
+  border-radius: 6px;
+
+  margin-bottom: 15px;
+
+  border: 1px solid #cbd5e1;
+
+}
+
+
+
+.item-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-bottom: 10px;
+
+  font-weight: bold;
+
+  font-size: 0.85rem;
+
+}
+
+
+
+.full-input {
+
+  width: 100%;
+
+  margin-bottom: 10px;
+
+  padding: 8px;
+
+  border: 1px solid #cbd5e1;
+
+  border-radius: 4px;
+
+  box-sizing: border-box;
+
+}
+
+
+
+.item-grid {
+
+  display: grid;
+
+  grid-template-columns: 2fr 1fr 1fr 1.5fr 1fr;
+
+  gap: 8px;
+
+}
+
+
+
+.item-grid input {
+
+  padding: 8px;
+
+  border: 1px solid #cbd5e1;
+
+  border-radius: 4px;
+
+  font-size: 0.85rem;
+
+  width: 100%;
+
+  box-sizing: border-box;
+
+}
+
+
+
+/* Buttons & Links */
+
+.add-btn-outline {
+
+  width: 100%;
+
+  padding: 10px;
+
+  border: 2px dashed #3b82f6;
+
+  background: transparent;
+
+  color: #3b82f6;
+
+  cursor: pointer;
+
+  border-radius: 6px;
+
+  font-weight: bold;
+
+  transition: background 0.2s;
+
+}
+
+
+
+.add-btn-outline:hover {
+
+  background: #eff6ff;
+
+}
+
+
+
+.remove-link {
+
+  background: none;
+
+  border: none;
+
+  color: #ef4444;
+
+  cursor: pointer;
+
+  font-size: 0.8rem;
+
+  text-decoration: underline;
+
+}
+
+
+
+.add-link {
+
+  background: none;
+
+  border: none;
+
+  color: #3b82f6;
+
+  cursor: pointer;
+
+  font-size: 0.9rem;
+
+  margin-top: 5px;
+
+}
+
+
+
+.remove-btn-small {
+
+  background: #fee2e2;
+
+  border: none;
+
+  color: #ef4444;
+
+  border-radius: 4px;
+
+  cursor: pointer;
+
+  padding: 0 10px;
+
+}
+
+
+
+/* Uploads */
+
+.upload-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 15px;
+
+  margin-top: 15px;
+
+}
+
+
+
+.file-input label {
+
+  display: block;
+
+  font-size: 0.8rem;
+
+  font-weight: bold;
+
+  margin-bottom: 5px;
+
+}
+
+
+
+.file-input input {
+
+  font-size: 0.75rem;
+
+  width: 100%;
+
+}
+
+
+
+.divider {
+
+  margin: 20px 0;
+
+  border: 0;
+
+  border-top: 1px solid #e2e8f0;
+
+}
+
+
+
+/* =========================================
+
+   3. INVOICE PREVIEW (A4) STYLES
+
+   ========================================= */
+
+
+
+.preview-panel {
+
+  width: 210mm;
+
+  min-height: 297mm;
+
+  background: white;
+
+  padding: 15mm;
+
+  border: 1px solid #000;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 11px;
+
+  color: #000;
+
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+
+  box-sizing: border-box;
+
+}
+
+
+
+.flex-header {
+
+  display: flex;
+
+  gap: 15px;
+
+  align-items: flex-start;
+
+}
+
+
+
+.preview-logo {
+
+  max-width: 80px;
+
+  height: auto;
+
+  object-fit: contain;
+
+}
+
+
+
+.top-banner {
+
+  text-align: center;
+
+  font-weight: bold;
+
+  border-bottom: 1px solid #000;
+
+  padding-bottom: 5px;
+
+  position: relative;
+
+}
+
+
+
+.duplicate {
+
+  position: absolute;
+
+  right: 0;
+
+  font-size: 9px;
+
+  text-transform: uppercase;
+
+}
+
+
+
+.header-grid {
+
+  display: grid;
+
+  grid-template-columns: 2fr 1fr 1fr;
+
+  border-bottom: 1px solid #000;
+
+}
+
+
+
+.company-info-col,
+
+.meta-col {
+
+  border-right: 1px solid #000;
+
+  padding: 8px;
+
+}
+
+
+
+.meta-col:last-child {
+
+  border-right: none;
+
+}
+
+
+
+.meta-row {
+
+  border-bottom: 1px solid #000;
+
+  height: 50%;
+
+  padding-top: 5px;
+
+}
+
+
+
+.meta-row:last-child {
+
+  border-bottom: none;
+
+}
+
+
+
+.company-title {
+
+  font-size: 18px;
+
+  color: #1a237e;
+
+  margin: 0;
+
+  font-weight: bold;
+
+}
+
+
+
+.bill-to-section {
+
+  padding: 10px;
+
+  border-bottom: 1px solid #000;
+
+}
+
+
+
+.label-box {
+
+  background: #eee;
+
+  display: inline-block;
+
+  padding: 2px 8px;
+
+  font-weight: bold;
+
+  margin-bottom: 5px;
+
+  border: 1px solid #000;
+
+}
+
+
+
+/* Tables */
+
+table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+}
+
+
+
+th,
+
+td {
+
+  border: 1px solid #000;
+
+  padding: 6px;
+
+  text-align: left;
+
+}
+
+
+
+.main-table thead th {
+
+  background: #f2f2f2;
+
+}
+
+
+
+.total-row {
+
+  font-weight: bold;
+
+  background: #f9f9f9;
+
+}
+
+
+
+.tax-analysis-table {
+
+  margin-top: 10px;
+
+  font-size: 10px;
+
+}
+
+
+
+.footer-grid {
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr 1fr;
+
+  border: 1px solid #000;
+
+  margin-top: 10px;
+
+}
+
+
+
+.bank-col,
+
+.terms-col,
+
+.sign-col {
+
+  padding: 8px;
+
+  border-right: 1px solid #000;
+
+}
+
+
+
+.sign-col {
+
+  border-right: none;
+
+  text-align: center;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: space-between;
+
+}
+
+
+
+.qr-img {
+
+  width: 70px;
+
+  height: 70px;
+
+  margin-right: 10px;
+
+}
+
+
+
+.sign-img {
+
+  width: 120px;
+
+  height: auto;
+
+  display: block;
+
+  margin: 10px auto;
+
+}
+
+
+
+.flex {
+
+  display: flex;
+
+}
+
+
+
+/* =========================================
+
+   4. PRINT OVERRIDES
+
+   ========================================= */
+
+
+
+@media print {
+
+  .form-panel-container {
+
+    display: none;
+
+  }
+
+  .download-btn {
+
+    display: none;
+
+  }
+
+  .preview-panel-container {
+
+    padding: 0;
+
+    background: none;
+
+    height: auto;
+
+    overflow: visible;
+
+  }
+
+  .preview-panel {
+
+    box-shadow: none;
+
+    border: none;
+
+    width: 100%;
+
+    margin: 0;
+
+    padding: 0;
+
+  }
+
+  body {
+
+    background: white;
+
+  }
+
+}
+
